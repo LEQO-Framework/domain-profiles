@@ -28,8 +28,8 @@
       "latest": "2.0.0"
     },
     {
-      "name": "Phase Retrieval",
-      "directory": "phase-retrieval",
+      "name": "Physics",
+      "directory": "physics",
       "versions": [
         "1.0.0"
       ],

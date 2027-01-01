@@ -28,7 +28,7 @@ modeler. They are kept for the evolution engine.
 
 ## Domains
 
-**Phase Retrieval** is a complete, executable profile: besides the blocks it contains
+**Physics** is a complete, executable profile for phase retrieval: besides the blocks it contains
 their Python implementations and data files, computed values, a template of the whole
 pipeline (`templates`) and the UI for its results in Camunda (`resultsForm`). The
 low-code modeler documents the demo in `docs/phase-retrieval`.

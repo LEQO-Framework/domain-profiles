@@ -13,10 +13,27 @@ subdirectory per domain, one JSON file per profile revision.
 index.json          # manifest listing all domains and their available versions
 ```
 
-## Domain
+## Blocks
 
-Currently a single domain, **Finance**, evolved across eleven revisions
-(`1.0.0` → `11.0.0`) rather than spread across many unrelated domains. Each
+`domainBlocks` groups the blocks by the categories of the low-code modeler:
+`dataTypes`, `Classical Operators` and `Quantum Operators`. The modeler reads the
+ports of a block from `inputPorts` and `outputPorts`:
+
+```json
+{ "name": "budget", "type": "Budget", "kind": "classical", "optional": false }
+```
+
+`ports` (data and control flow), `container` and `allowedChildren` are not used by the
+modeler. They are kept for the evolution engine.
+
+## Domains
+
+**Physics** is a complete, executable profile for phase retrieval: besides the blocks it contains
+their Python implementations and data files, computed values, a template of the whole
+pipeline (`templates`) and the UI for its results in Camunda (`resultsForm`). The
+low-code modeler documents the demo in `docs/phase-retrieval`.
+
+**Finance** is evolved across eleven revisions (`1.0.0` → `11.0.0`). Each
 transition targets a different part of the conflict taxonomy: block removal,
 type narrowing and widening, required and optional properties, `min`/`max`
 constraints, constraint value changes and removals, block renames, custom

@@ -26,6 +26,14 @@
         "2.0.0"
       ],
       "latest": "2.0.0"
+    },
+    {
+      "name": "Physics",
+      "directory": "physics",
+      "versions": [
+        "1.0.0"
+      ],
+      "latest": "1.0.0"
     }
   ]
 }
